@@ -239,7 +239,7 @@ Replace `<tag>` with the version tag corresponding to your {product-short} versi
 `
 
 |*PagerDuty Frontend*
-|0.21.0|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin:<tag>`
+|0.21.1|`oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin:<tag>`
 
 `
 
